@@ -192,7 +192,9 @@ Explain how the added network delay affects the lag of each input. Does delaying
 
 ## 10.4 Execution on separate machines
 
-Now, we will run `Vision` and `Braking` on two separate devices (e.g., laptops or desktops). One device (**RTI device**) will run the runtime infrastructure (RTI) and `federate__braking`; the other (**Vision device**) will run `federate__vision`.
+Now, we will run `Vision` and `Braking` on two physically separate devices (e.g., laptops or desktops). One device (**RTI device**) will run the runtime infrastructure (RTI) and `federate__braking`; the other (**Vision device**) will run `federate__vision`. 
+
+Running one program on a host machine and the other in a virtual machine (VM) on the same host is not allowed. The purpose of this exercise is to have two programs running on separate physical machines cooperate through network communication.
 
 **Note:** Both devices should be connected to the same network. As a sanity check, find the IPv4 address of each device and verify that they can ping each other before continuing. Some Wi-Fi routers, especially those on guest or campus networks, may prevent connected devices from communicating with each other. If possible, we recommend connecting both devices to a personal mobile hotspot instead.
 
